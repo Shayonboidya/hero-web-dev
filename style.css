@@ -171,11 +171,15 @@ body{
     align-items: center;
     justify-content: space-between;
     margin-bottom: 24px;
+<<<<<<< HEAD
     transition: all 0.4s;
 }
 .project-card:hover{
     box-shadow: 0px 15px 30px rgba(0,0,0,0.15);
     transform: translateY(-5px);
+=======
+    /* box-shadow: 0px 5px 10px #00000025; */
+>>>>>>> 09f0881065b41b901d19e0552514415e2d4abf2d
 }
 .project-card img{
     width: 100%;
@@ -217,10 +221,16 @@ body{
     border-radius: 16px;
 }
 .company-img:hover{
+<<<<<<< HEAD
     /* border: 1px solid #6A14DA; */
     box-shadow: 0px 15px 30px rgba(0,0,0,0.15) ;
     transform: translateY(-5px);
     transition: all 0.5s;
+=======
+    border: 1px solid #6A14DA;
+    transform: translateY(-5px);
+    transition: all 0.4s;
+>>>>>>> 09f0881065b41b901d19e0552514415e2d4abf2d
 }
 .experience-button{
     text-align: center;
